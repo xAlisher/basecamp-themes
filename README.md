@@ -1,12 +1,13 @@
 # Basecamp themes
 
-Three colour themes for [Logos Basecamp](https://github.com/logos-co/logos-basecamp) 0.4.0 and later.
+Four colour themes for [Logos Basecamp](https://github.com/logos-co/logos-basecamp) 0.4.0 and later.
 
 | Theme | Mode | Preview |
 |---|---|---|
 | **Aurora** | dark | ![Aurora](aurora/screenshot.png) |
 | **Hacker** | dark | ![Hacker](hacker/screenshot.png) |
 | **Catppuccin Mocha** | dark | ![Catppuccin Mocha](catppuccin-mocha/screenshot.png) |
+| **Field** | dark | ![Field](field/screenshot.png) |
 
 ## Install
 
