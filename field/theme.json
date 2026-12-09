@@ -1,0 +1,82 @@
+{
+  "formatVersion": 1,
+  "id": "terricola.field",
+  "name": "Field",
+  "author": "terricola",
+  "mode": "dark",
+  "palette": {
+    "background": "#060B15",
+    "backgroundSecondary": "#0A1525",
+    "backgroundTertiary": "#101D2E",
+    "backgroundElevated": "#13243B",
+    "backgroundMuted": "#172C43",
+    "backgroundBlack": "#020606",
+    "backgroundInset": "#080F1B",
+    "backgroundButton": "#172C43",
+
+    "surface": "#101D2E",
+    "surfaceRaised": "#13243B",
+    "surfaceInteractiveHover": "#203850",
+    "surfaceRecessed": "#080F1B",
+    "surfaceContrast": "#304965",
+
+    "text": "#E6F3FA",
+    "textSecondary": "#B7CDDE",
+    "textSubtle": "#A3B7CC",
+    "textTertiary": "#93ABC3",
+    "textPlaceholder": "#879CB6",
+    "textMuted": "#879CB6",
+
+    "border": "#243C56",
+    "borderSecondary": "#1C3052",
+    "borderTertiary": "#304965",
+    "borderSubtle": "#172C43",
+    "borderHairline": "#243C5680",
+    "borderGlyph": "#879CB680",
+    "borderInteractive": "#426887",
+    "borderDark": "#0A1525",
+    "borderStrong": "#426887",
+
+    "primary": "#52D2F1",
+    "primaryHover": "#83E4FA",
+    "primaryPressed": "#2AA6C9",
+    "primarySoft": "#52D2F126",
+    "primaryForeground": "#060B15",
+    "primaryBorder": "#52D2F1",
+
+    "success": "#4FE3C8",
+    "successHover": "#83F2DC",
+    "successPressed": "#30BAA3",
+    "successBorder": "#4FE3C866",
+
+    "error": "#F281A0",
+    "errorHover": "#FFA5BA",
+    "errorPressed": "#D96185",
+    "errorBorder": "#F281A066",
+
+    "warning": "#F2CB85",
+    "warningHover": "#FFE0A6",
+    "warningBorder": "#F2CB8566",
+
+    "info": "#7EA7FF",
+    "notification": "#9A80F0",
+
+    "accentOrange": "#9A80F0",
+    "accentOrangeMid": "#B8A4FF",
+    "accentOrangeDeep": "#8064D8",
+    "accentBurntOrange": "#7259BF",
+    "accentYellowSoft": "#F2CB85",
+
+    "hover": "#203850",
+    "pressed": "#172C43",
+    "disabled": "#52677D",
+    "focus": "#52D2F1",
+
+    "glassOverlay": "#52D2F10D",
+    "glassStrong": "#52D2F126",
+    "overlayDark": "#02060680",
+    "overlayLight": "#E6F3FA0F",
+    "overlayOrange": "#9A80F04D",
+    "scrim": "#020606CC"
+  }
+}
